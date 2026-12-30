@@ -4,7 +4,7 @@ import { loadModuleSync } from 'module-compat';
 import { type SpawnOptions, spawnOptions } from 'node-version-utils';
 import semver from 'semver';
 
-import resolveVersion from './lib/resolveVersion.ts';
+import resolveVersion from './lib/resolve-version.ts';
 import type { BindOptions, BoundAsyncCaller, CallerCallback } from './types.ts';
 
 // `node -e`, `node -p` and stdin scripts define require and __filename as globals, so a typeof check alone

@@ -1,4 +1,4 @@
-import bindSync from './bindSync.ts';
+import bindSync from './bind-sync.ts';
 import type { CallOptions } from './types.ts';
 
 /**
